@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Software Engineer & IoT Enthusiast</title>
+  
+  <!-- Font Awesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-bracket">&lt;</span>Dev<span class="text-cyan">Craft</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#contact" class="btn btn-outline btn-sm">Hubungi Saya</a>
+      </nav>
+
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">
+            <span class="status-dot"></span> Siap untuk Proyek Baru & Kolaborasi
+          </div>
+          <h1 class="hero-title">
+            Membangun Solusi Digital yang <span class="gradient-text">Efisien, Tangguh, & Terukur</span>.
+          </h1>
+          <p class="hero-description">
+            Software Engineer & Developer yang berfokus pada arsitektur backend, integrasi sistem & API, platform web modern, serta eksplorasi IoT.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-layer-group"></i> Lihat Proyek
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-paper-plane"></i> Hubungi Saya
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Proyek Selesai</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">99.8%</span>
+              <span class="stat-label">System Uptime</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Dedikasi Solutif</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terminal Window Mockup -->
+        <div class="terminal-wrapper">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="dot close"></span>
+                <span class="dot minimize"></span>
+                <span class="dot expand"></span>
+              </div>
+              <div class="terminal-title">developer@workspace: ~</div>
+              <div class="terminal-icon"><i class="fa-solid fa-terminal"></i></div>
+            </div>
+            <div class="terminal-body font-mono">
+              <p class="text-zinc"><span class="text-cyan">$</span> whoami</p>
+              <p class="text-emerald">&gt; Alfi | Software & System Developer</p>
+              
+              <p class="text-zinc mt-3"><span class="text-cyan">$</span> cat skills.json</p>
+              <pre class="json-output">
+{
+  "focus": ["Backend API", "Web Apps", "IoT Systems"],
+  "stack": ["JavaScript/TypeScript", "Python", "Java", "SQL"],
+  "server": ["Debian", "Docker", "REST API", "Microservices"],
+  "passion": "Building reliable high-performance systems"
+}</pre>
+              <p class="text-zinc mt-3"><span class="text-cyan">$</span> check-availability</p>
+              <p class="text-cyan">&gt; [OK] Status: Open for challenges & freelance</p>
+              <p class="terminal-cursor text-cyan mt-3">$ <span class="blink">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Tech Stack</span>
+          <h2 class="section-title">Teknologi & Instrumen Andalan</h2>
+          <p class="section-subtitle">Alat dan bahasa yang digunakan untuk merancang dan mengeksekusi sistem digital.</p>
+        </div>
+
+        <div class="skills-filter-wrapper">
+          <button class="skill-tab active" data-filter="all">Semua</button>
+          <button class="skill-tab" data-filter="backend">Backend & DB</button>
+          <button class="skill-tab" data-filter="frontend">Frontend</button>
+          <button class="skill-tab" data-filter="devops">DevOps & System</button>
+          <button class="skill-tab" data-filter="iot">IoT & Hardware</button>
+        </div>
+
+        <div class="skills-grid" id="skillsContainer">
+          <!-- Skill Items -->
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon text-cyan"><i class="fa-brands fa-node-js"></i></div>
+            <h4>Node.js / Express</h4>
+            <p>Arsitektur REST API & Web Server</p>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon text-yellow"><i class="fa-brands fa-python"></i></div>
+            <h4>Python</h4>
+            <p>Automasi, Data Scripting & YOLO AI</p>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon text-orange"><i class="fa-brands fa-java"></i></div>
+            <h4>Java</h4>
+            <p>Aplikasi Enterprise & Desktop GUI</p>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon text-blue"><i class="fa-solid fa-database"></i></div>
+            <h4>PostgreSQL / MySQL</h4>
+            <p>Optimasi Query & Relational Schema</p>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon text-cyan"><i class="fa-brands fa-react"></i></div>
+            <h4>React.js</h4>
+            <p>UI Dinamis & Single Page Application</p>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon text-blue"><i class="fa-brands fa-css3-alt"></i></div>
+            <h4>Modern CSS & Tailwind</h4>
+            <p>Responsive, Accessible & Modern UX</p>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon text-blue"><i class="fa-brands fa-docker"></i></div>
+            <h4>Docker</h4>
+            <p>Containerization & Env Isolation</p>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon text-red"><i class="fa-brands fa-linux"></i></div>
+            <h4>Linux Server (Debian)</h4>
+            <p>Server Admin, Bash & Deployment</p>
+          </div>
+          <div class="skill-card" data-category="iot">
+            <div class="skill-icon text-emerald"><i class="fa-solid fa-microchip"></i></div>
+            <h4>ESP32 & Sensors</h4>
+            <p>Serial Comm, BLE & Microcontroller</p>
+          </div>
+          <div class="skill-card" data-category="devops">
+            <div class="skill-icon text-orange"><i class="fa-brands fa-git-alt"></i></div>
+            <h4>Git & GitHub</h4>
+            <p>Version Control & CI/CD Pipelines</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-darker" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Portofolio Proyek Terpilih</h2>
+          <p class="section-subtitle">Studi kasus dan aplikasi nyata yang berhasil dikembangkan.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1 -->
+          <article class="project-card">
+            <div class="project-banner bg-gradient-1">
+              <i class="fa-solid fa-network-wired project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Backend</span>
+                <span class="tag">API Integration</span>
+                <span class="tag">Healthcare</span>
+              </div>
+              <h3 class="project-title">Bridging API & Hospital Management</h3>
+              <p class="project-summary">
+                Sistem perantara integrasi data rekam medis elektronik dan verifikasi klaim asuransi kesehatan secara otomatis, aman, dan real-time.
+              </p>
+              <div class="project-footer">
+                <div class="tech-stack-icons">
+                  <span title="Node.js"><i class="fa-brands fa-node-js"></i></span>
+                  <span title="SQL"><i class="fa-solid fa-database"></i></span>
+                  <span title="Docker"><i class="fa-brands fa-docker"></i></span>
+                </div>
+                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card">
+            <div class="project-banner bg-gradient-2">
+              <i class="fa-solid fa-car-side project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">IoT</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">ESP32</span>
+              </div>
+              <h3 class="project-title">Smart Parking System with YOLO Vision</h3>
+              <p class="project-summary">
+                Deteksi slot parkir kosong menggunakan algoritma visual YOLO yang dihubungkan ke mikrokontroler ESP32 via serial protocol untuk display real-time.
+              </p>
+              <div class="project-footer">
+                <div class="tech-stack-icons">
+                  <span title="Python"><i class="fa-brands fa-python"></i></span>
+                  <span title="Hardware"><i class="fa-solid fa-microchip"></i></span>
+                  <span title="Linux"><i class="fa-brands fa-linux"></i></span>
+                </div>
+                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card">
+            <div class="project-banner bg-gradient-3">
+              <i class="fa-solid fa-chart-line project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Fullstack</span>
+                <span class="tag">Inventory</span>
+                <span class="tag">Database</span>
+              </div>
+              <h3 class="project-title">Enterprise Inventory & Production Flow</h3>
+              <p class="project-summary">
+                Platform manajemen inventaris dan pelacakan transaksi produksi dengan pencatatan log harian, pelaporan finansial, dan cetak invoice termal otomatis.
+              </p>
+              <div class="project-footer">
+                <div class="tech-stack-icons">
+                  <span title="Fullstack"><i class="fa-solid fa-code"></i></span>
+                  <span title="MySQL"><i class="fa-solid fa-database"></i></span>
+                  <span title="Tailwind"><i class="fa-brands fa-css3"></i></span>
+                </div>
+                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Timeline Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Track Record</span>
+          <h2 class="section-title">Perjalanan Profesional</h2>
+          <p class="section-subtitle">Pengalaman membangun produk dan memecahkan tantangan teknologi.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 — Sekarang</span>
+              <h3 class="timeline-role">Software Developer & System Integration</h3>
+              <p class="timeline-company">IT & Enterprise Solutions</p>
+              <p class="timeline-desc">
+                Mengembangkan integrasi API eksternal, controller server mikro, otomasi pencetakan termal, serta pemeliharaan server database production.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — 2024</span>
+              <h3 class="timeline-role">IoT & Embedded Project Lead</h3>
+              <p class="timeline-company">Academic & Independent R&D</p>
+              <p class="timeline-desc">
+                Merancang prototipe IoT pintar berbasis ESP32, sensor ultrasonik, modul BLE, dan integrasi visi komputer cerdas untuk kebutuhan otomasi harian.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-darker" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-header">
+            <span class="section-tag">Kolaborasi</span>
+            <h2 class="section-title">Mulai Sesuatu yang Hebat Bersama</h2>
+            <p class="section-subtitle">Punya proyek menarik, kebutuhan integrasi sistem, atau tawaran kerja? Kirimkan pesan sekarang.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <p id="emailText">alfisyahrinramadan547@gmail.com</p>
+                  <button class="copy-btn" id="copyEmailBtn">
+                    <i class="fa-regular fa-copy"></i> Salin Email
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <h4>GitHub</h4>
+                  <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" class="link-hover">
+                    github.com/alfsrdn547 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h4>Lokasi</h4>
+                  <p>Tangerang / Jakarta, Indonesia (GMT+7)</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input type="text" id="name" required placeholder="Contoh: Budi Santoso">
+              </div>
+              <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" required placeholder="budi@example.com">
+              </div>
+              <div class="form-group">
+                <label for="message">Pesan atau Deskripsi Proyek</label>
+                <textarea id="message" rows="4" required placeholder="Ceritakan detail ide atau sistem yang ingin dibuat..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                <span>Kirim Pesan</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Alfi Syahrin Ramdan. Built with pure HTML, CSS, & Vanilla JS.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#hero" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMsg">Berhasil disalin!</span>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
