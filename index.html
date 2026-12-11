@@ -3,385 +3,426 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio | Software Engineer & IoT Enthusiast</title>
-  
-  <!-- Font Awesome & Google Fonts -->
+  <title>Alfi Syahrin Ramdan — UI/UX Designer &amp; Developer</title>
+  <meta name="description" content="Portofolio Alfi Syahrin Ramdan — UI/UX Designer & Developer. Web apps, integrasi sistem, dan IoT.">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  
-    <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/tailwind.css">
 </head>
-<body>
+<body class="min-h-screen bg-[#0B0F19] font-sans text-slate-300 antialiased selection:bg-indigo-500/30">
 
-  <!-- Ambient Glow Effects -->
-  <div class="glow-orb orb-1"></div>
-  <div class="glow-orb orb-2"></div>
-  <div class="glow-orb orb-3"></div>
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -left-32 -top-40 h-[32rem] w-[32rem] rounded-full bg-indigo-600/25 blur-[140px]"></div>
+    <div class="absolute -right-40 top-1/3 h-[30rem] w-[30rem] rounded-full bg-cyan-500/20 blur-[150px]"></div>
+    <div class="absolute bottom-0 left-1/3 h-[28rem] w-[28rem] rounded-full bg-violet-700/20 blur-[150px]"></div>
+  </div>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="container nav-container">
-      <a href="#" class="logo">
-        <span class="logo-bracket">&lt;</span>Dev<span class="text-cyan">Craft</span><span class="logo-bracket">/&gt;</span>
-      </a>
+  <!-- ===== Navbar ===== -->
+  <header class="sticky top-0 z-50 px-4 pt-4">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-3 backdrop-blur-xl">
+      <a href="#home" class="font-script text-2xl text-white">Alfi<span class="text-cyan-400">.</span></a>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#about" class="nav-link">Tentang</a>
-        <a href="#skills" class="nav-link">Keahlian</a>
-        <a href="#projects" class="nav-link">Proyek</a>
-        <a href="#experience" class="nav-link">Pengalaman</a>
-        <a href="#contact" class="btn btn-outline btn-sm">Hubungi Saya</a>
-      </nav>
+      <div class="hidden items-center gap-7 md:flex">
+        <a href="#home" class="text-sm font-medium text-slate-400 transition hover:text-white">Home</a>
+        <a href="#services" class="text-sm font-medium text-slate-400 transition hover:text-white">Services</a>
+        <a href="#portfolio" class="text-sm font-medium text-slate-400 transition hover:text-white">Portfolio</a>
+        <a href="#skills" class="text-sm font-medium text-slate-400 transition hover:text-white">Skills</a>
+        <a href="#contact" class="text-sm font-medium text-slate-400 transition hover:text-white">Contact</a>
+      </div>
 
-      <button class="menu-btn" id="menuToggle" aria-label="Toggle Navigation">
-        <i class="fa-solid fa-bars"></i>
-      </button>
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="hidden rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:brightness-110 sm:block">Hire Me</a>
+        <button id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks" class="rounded-xl border border-white/10 p-2 text-slate-300 md:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="navLinks" class="mx-auto mt-2 hidden max-w-6xl flex-col gap-1 rounded-2xl border border-white/10 bg-[#0B0F19]/95 p-4 backdrop-blur-xl md:hidden">
+      <a href="#home" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5">Home</a>
+      <a href="#services" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5">Services</a>
+      <a href="#portfolio" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5">Portfolio</a>
+      <a href="#skills" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5">Skills</a>
+      <a href="#contact" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5">Contact</a>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <div class="badge">
-            <span class="status-dot"></span> Siap untuk Proyek Baru & Kolaborasi
+  <main class="mx-auto max-w-6xl px-4">
+
+    <!-- ===== Hero ===== -->
+    <section id="home" class="grid items-center gap-12 py-16 md:grid-cols-2 md:py-24">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium text-slate-300 backdrop-blur">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_2px_rgba(52,211,153,0.6)]"></span>
+          UI/UX Designer &amp; Developer
+        </span>
+
+        <h1 class="mt-6 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
+          Halo, saya<br>
+          Alfi Syahrin <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Ramdan</span>
+        </h1>
+
+        <p class="mt-5 max-w-lg text-base leading-relaxed text-slate-400">
+          Saya merancang antarmuka yang bersih sekaligus membangun sistem backend yang andal — dari desain UI hingga integrasi API produksi.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:brightness-110">Hire Me</a>
+          <a href="#skills" class="rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-white/30 hover:bg-white/5">
+            <i class="fa-solid fa-download mr-2"></i>Download CV
+          </a>
+        </div>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <span class="text-xs uppercase tracking-widest text-slate-500">Tools I use:</span>
+          <div class="flex gap-2">
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 backdrop-blur"><i class="fa-brands fa-figma"></i></span>
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 backdrop-blur"><i class="fa-brands fa-react"></i></span>
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 backdrop-blur"><i class="fa-brands fa-node-js"></i></span>
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 backdrop-blur"><i class="fa-brands fa-python"></i></span>
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 backdrop-blur"><i class="fa-brands fa-docker"></i></span>
           </div>
-          <h1 class="hero-title">
-            Membangun Solusi Digital yang <span class="gradient-text">Efisien, Tangguh, & Terukur</span>.
-          </h1>
-          <p class="hero-description">
-            Software Engineer & Developer yang berfokus pada arsitektur backend, integrasi sistem & API, platform web modern, serta eksplorasi IoT.
+        </div>
+      </div>
+
+      <div class="relative mx-auto flex w-full max-w-sm items-center justify-center">
+        <div class="absolute inset-6 rounded-[2.5rem] bg-gradient-to-br from-indigo-500/40 to-cyan-400/30 blur-3xl"></div>
+        <div class="relative rounded-[2.5rem] bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400 p-[2px] shadow-[0_0_60px_rgba(99,102,241,0.35)]">
+          <div class="h-72 w-72 overflow-hidden rounded-[2.4rem] bg-[#0B0F19] sm:h-80 sm:w-80">
+            <img src="/assets/profil.png" alt="Foto Alfi Syahrin Ramdan" class="h-full w-full object-cover object-center">
+          </div>
+        </div>
+        <div class="absolute -right-2 top-1/2 hidden -translate-y-1/2 flex-col gap-2 sm:flex">
+          <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 backdrop-blur transition hover:text-white"><i class="fa-brands fa-github text-sm"></i></a>
+          <a href="mailto:alfisyahrinramadan547@gmail.com" aria-label="Email" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 backdrop-blur transition hover:text-white"><i class="fa-regular fa-envelope text-sm"></i></a>
+          <a href="#portfolio" aria-label="Portfolio" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 backdrop-blur transition hover:text-white"><i class="fa-solid fa-layer-group text-sm"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="py-16">
+      <div class="mb-10 text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">What I do</span>
+        <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Services Provided For My Clients</h2>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-indigo-300"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3 class="text-lg font-semibold text-white">UI/UX Design</h3>
+          <div class="mt-3 flex flex-wrap gap-1.5">
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">Figma</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">Wireframe</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">Design System</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-400">Perancangan antarmuka yang fokus pada keterbacaan, konsistensi, dan alur pengguna yang jelas.</p>
+          <a href="#portfolio" class="mt-6 inline-block text-sm font-semibold text-cyan-400 transition group-hover:text-cyan-300">Explore Service &rarr;</a>
+        </article>
+
+        <article class="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-cyan-300"><i class="fa-solid fa-code"></i></div>
+          <h3 class="text-lg font-semibold text-white">Web Development</h3>
+          <div class="mt-3 flex flex-wrap gap-1.5">
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">React</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">TypeScript</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">Tailwind</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-400">Pembangunan aplikasi web responsif, dari komponen antarmuka hingga integrasi API dan database.</p>
+          <a href="#portfolio" class="mt-6 inline-block text-sm font-semibold text-cyan-400 transition group-hover:text-cyan-300">Explore Service &rarr;</a>
+        </article>
+
+        <article class="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-violet-300"><i class="fa-solid fa-microchip"></i></div>
+          <h3 class="text-lg font-semibold text-white">System Integration &amp; IoT</h3>
+          <div class="mt-3 flex flex-wrap gap-1.5">
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">REST API</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">Python</span>
+            <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-slate-400">ESP32</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-400">Menghubungkan layanan, perangkat, dan basis data agar saling bertukar data secara real-time.</p>
+          <a href="#portfolio" class="mt-6 inline-block text-sm font-semibold text-cyan-400 transition group-hover:text-cyan-300">Explore Service &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Special Skills ===== -->
+    <section id="skills" class="grid gap-10 py-16 md:grid-cols-2 md:items-center">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">Special Skills</span>
+        <h2 class="mt-2 text-3xl font-bold leading-snug text-white sm:text-4xl">My Special Skill Field Here.</h2>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+          Kombinasi riset pengguna, desain antarmuka, dan rekayasa perangkat lunak — saya menutup jarak antara desain dan implementasi nyata di produksi.
+        </p>
+        <a href="#contact" class="mt-7 inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-white/30 hover:bg-white/5">
+          Get Resume &rarr;
+        </a>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-7 backdrop-blur-md">
+        <div class="space-y-7">
+          <div>
+            <div class="mb-2 flex items-center justify-between">
+              <span class="text-sm font-medium text-slate-200">UI/UX Design</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] font-semibold text-cyan-300">92%</span>
+            </div>
+            <div class="h-2 w-full overflow-hidden rounded-full bg-white/5">
+              <div class="h-full w-[92%] rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="mb-2 flex items-center justify-between">
+              <span class="text-sm font-medium text-slate-200">Development</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] font-semibold text-cyan-300">85%</span>
+            </div>
+            <div class="h-2 w-full overflow-hidden rounded-full bg-white/5">
+              <div class="h-full w-[85%] rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="mb-2 flex items-center justify-between">
+              <span class="text-sm font-medium text-slate-200">Illustration</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] font-semibold text-cyan-300">80%</span>
+            </div>
+            <div class="h-2 w-full overflow-hidden rounded-full bg-white/5">
+              <div class="h-full w-[80%] rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats ===== -->
+    <section class="grid gap-4 py-10 sm:grid-cols-3">
+      <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-md transition hover:border-white/20">
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-indigo-300"><i class="fa-solid fa-face-smile"></i></span>
+        <div>
+          <p class="text-2xl font-bold text-white">258+</p>
+          <p class="text-xs text-slate-400">Happy Clients</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-md transition hover:border-white/20">
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-cyan-300"><i class="fa-solid fa-diagram-project"></i></span>
+        <div>
+          <p class="text-2xl font-bold text-white">258+</p>
+          <p class="text-xs text-slate-400">Projects Completed</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-md transition hover:border-white/20">
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-violet-300"><i class="fa-solid fa-award"></i></span>
+        <div>
+          <p class="text-2xl font-bold text-white">8+</p>
+          <p class="text-xs text-slate-400">Years of Experience</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Portfolio ===== -->
+    <section id="portfolio" class="py-16">
+      <div class="mb-8 text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">Portfolio</span>
+        <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Selected Complete Projects</h2>
+      </div>
+
+      <div id="projectTabs" class="mb-8 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Filter proyek">
+        <button type="button" data-project-filter="all" class="project-tab rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 px-4 py-2 text-xs font-semibold text-white">All</button>
+        <button type="button" data-project-filter="uiux" class="project-tab rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold text-slate-400 transition hover:text-white">UI/UX</button>
+        <button type="button" data-project-filter="web" class="project-tab rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold text-slate-400 transition hover:text-white">Web Dev</button>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="project-card group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20" data-category="web">
+          <div class="p-3">
+            <div class="flex h-44 w-full items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-white/[0.01]">
+              <i class="fa-brands fa-github text-6xl text-slate-500 transition group-hover:text-white"></i>
+            </div>
+          </div>
+          <div class="flex items-start justify-between gap-3 p-5 pt-0">
+            <div>
+              <h3 class="text-base font-semibold text-white">ExamCore CBT</h3>
+              <a href="https://examcbt-sekolah-v1.vercel.app" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-xs font-medium text-slate-400 transition hover:text-cyan-400">View Case Study</a>
+            </div>
+            <a href="https://examcbt-sekolah-v1.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Buka ExamCore CBT" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition group-hover:border-cyan-400/40 group-hover:text-cyan-400"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20" data-category="web">
+          <div class="p-3">
+            <div class="flex h-44 w-full items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-white/[0.01]">
+              <i class="fa-brands fa-github text-6xl text-slate-500 transition group-hover:text-white"></i>
+            </div>
+          </div>
+          <div class="flex items-start justify-between gap-3 p-5 pt-0">
+            <div>
+              <h3 class="text-base font-semibold text-white">Aplikasi PKM — RPH</h3>
+              <a href="https://aplikasi-pkm.vercel.app" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-xs font-medium text-slate-400 transition hover:text-cyan-400">View Case Study</a>
+            </div>
+            <a href="https://aplikasi-pkm.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Buka Aplikasi PKM" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition group-hover:border-cyan-400/40 group-hover:text-cyan-400"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md transition hover:-translate-y-1 hover:border-white/20" data-category="uiux">
+          <div class="p-3">
+            <div class="flex h-44 w-full items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-white/[0.01]">
+              <i class="fa-brands fa-github text-6xl text-slate-500 transition group-hover:text-white"></i>
+            </div>
+          </div>
+          <div class="flex items-start justify-between gap-3 p-5 pt-0">
+            <div>
+              <h3 class="text-base font-semibold text-white">Deteksi Kantuk</h3>
+              <a href="https://github.com/alfsrdn547/PROJECT_UAS_DETEKSI_KANTUK" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-xs font-medium text-slate-400 transition hover:text-cyan-400">View Case Study</a>
+            </div>
+            <a href="https://github.com/alfsrdn547/PROJECT_UAS_DETEKSI_KANTUK" target="_blank" rel="noopener noreferrer" aria-label="Buka Deteksi Kantuk" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition group-hover:border-cyan-400/40 group-hover:text-cyan-400"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="py-16">
+      <div class="mb-8 text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">Testimonials</span>
+        <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Satisfied Clients Say</h2>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md transition hover:border-white/20">
+          <div class="flex items-center gap-3">
+            <span class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-indigo-500 to-cyan-400 text-sm font-bold text-white">RS</span>
+            <div>
+              <p class="text-sm font-semibold text-white">Rina S.</p>
+              <p class="text-xs text-slate-500">Product Manager</p>
+            </div>
+          </div>
+          <div class="mt-4 flex gap-1 text-[#FBBF24]">
+            <i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-400">
+            &ldquo;Alfi memahami kebutuhan produk dengan cepat dan menerjemahkannya menjadi antarmuka yang rapi. Integrasi backend-nya juga stabil saat dipakai tim operasional.&rdquo;
           </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">
-              <i class="fa-solid fa-layer-group"></i> Lihat Proyek
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <i class="fa-regular fa-paper-plane"></i> Hubungi Saya
-            </a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat-item">
-              <span class="stat-number">15+</span>
-              <span class="stat-label">Proyek Selesai</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">99.8%</span>
-              <span class="stat-label">System Uptime</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">100%</span>
-              <span class="stat-label">Dedikasi Solutif</span>
-            </div>
-          </div>
-        </div>
+          <a href="#contact" class="mt-5 inline-block text-[11px] font-bold uppercase tracking-[0.15em] text-cyan-400">Read More &rarr;</a>
+        </article>
 
-        <!-- Terminal Window Mockup -->
-        <div class="terminal-wrapper">
-          <div class="terminal-card">
-            <div class="terminal-header">
-              <div class="terminal-buttons">
-                <span class="dot close"></span>
-                <span class="dot minimize"></span>
-                <span class="dot expand"></span>
-              </div>
-              <div class="terminal-title">developer@workspace: ~</div>
-              <div class="terminal-icon"><i class="fa-solid fa-terminal"></i></div>
-            </div>
-            <div class="terminal-body font-mono">
-              <p class="text-zinc"><span class="text-cyan">$</span> whoami</p>
-              <p class="text-emerald">&gt; Alfi | Software & System Developer</p>
-              
-              <p class="text-zinc mt-3"><span class="text-cyan">$</span> cat skills.json</p>
-              <pre class="json-output">
-{
-  "focus": ["Backend API", "Web Apps", "IoT Systems"],
-  "stack": ["JavaScript/TypeScript", "Python", "Java", "SQL"],
-  "server": ["Debian", "Docker", "REST API", "Microservices"],
-  "passion": "Building reliable high-performance systems"
-}</pre>
-              <p class="text-zinc mt-3"><span class="text-cyan">$</span> check-availability</p>
-              <p class="text-cyan">&gt; [OK] Status: Open for challenges & freelance</p>
-              <p class="terminal-cursor text-cyan mt-3">$ <span class="blink">_</span></p>
+        <article class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md transition hover:border-white/20">
+          <div class="flex items-center gap-3">
+            <span class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 to-indigo-400 text-sm font-bold text-white">BP</span>
+            <div>
+              <p class="text-sm font-semibold text-white">Bayu P.</p>
+              <p class="text-xs text-slate-500">Operations Lead</p>
             </div>
           </div>
+          <div class="mt-4 flex gap-1 text-[#FBBF24]">
+            <i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-400">
+            &ldquo;Sistem pencatatan kami jadi jauh lebih cepat dan minim kesalahan input. Komunikasi selama pengerjaan jelas dan setiap revisi ditangani dengan rapi.&rdquo;
+          </p>
+          <a href="#contact" class="mt-5 inline-block text-[11px] font-bold uppercase tracking-[0.15em] text-cyan-400">Read More &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="py-12">
+      <div class="rounded-3xl border border-white/10 bg-white/[0.03] p-8 backdrop-blur-md sm:p-10">
+        <div class="mx-auto max-w-2xl text-center">
+          <h2 class="text-2xl font-bold text-white sm:text-3xl">Stay in the loop</h2>
+          <p class="mt-2 text-sm text-slate-400">Dapatkan catatan singkat seputar UI/UX, web development, dan eksperimen IoT.</p>
+          <form id="newsletterForm" class="mx-auto mt-6 flex max-w-md flex-col gap-2 sm:flex-row">
+            <label for="newsletterEmail" class="sr-only">Email</label>
+            <input id="newsletterEmail" type="email" required placeholder="nama@email.com" class="w-full rounded-full border border-white/10 bg-[#0B0F19] px-5 py-3 text-sm text-slate-200 placeholder:text-slate-500 focus:border-cyan-400/50 focus:outline-none">
+            <button type="submit" class="shrink-0 rounded-full bg-gradient-to-r from-indigo-500 to-sky-400 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:brightness-110">Subscribe</button>
+          </form>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Tech Stack</span>
-          <h2 class="section-title">Teknologi & Instrumen Andalan</h2>
-          <p class="section-subtitle">Alat dan bahasa yang digunakan untuk merancang dan mengeksekusi sistem digital.</p>
-        </div>
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="grid gap-6 py-16 md:grid-cols-2">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">Contact</span>
+        <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Let&rsquo;s build something great.</h2>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+          Punya proyek, kebutuhan integrasi sistem, atau tawaran kerja? Kirimkan detail singkatnya.
+        </p>
 
-        <div class="skills-filter-wrapper">
-          <button class="skill-tab active" data-filter="all">Semua</button>
-          <button class="skill-tab" data-filter="backend">Backend & DB</button>
-          <button class="skill-tab" data-filter="frontend">Frontend</button>
-          <button class="skill-tab" data-filter="devops">DevOps & System</button>
-          <button class="skill-tab" data-filter="iot">IoT & Hardware</button>
-        </div>
-
-        <div class="skills-grid" id="skillsContainer">
-          <!-- Skill Items -->
-          <div class="skill-card" data-category="backend">
-            <div class="skill-icon text-cyan"><i class="fa-brands fa-node-js"></i></div>
-            <h4>Node.js / Express</h4>
-            <p>Arsitektur REST API & Web Server</p>
-          </div>
-          <div class="skill-card" data-category="backend">
-            <div class="skill-icon text-yellow"><i class="fa-brands fa-python"></i></div>
-            <h4>Python</h4>
-            <p>Automasi, Data Scripting & YOLO AI</p>
-          </div>
-          <div class="skill-card" data-category="backend">
-            <div class="skill-icon text-orange"><i class="fa-brands fa-java"></i></div>
-            <h4>Java</h4>
-            <p>Aplikasi Enterprise & Desktop GUI</p>
-          </div>
-          <div class="skill-card" data-category="backend">
-            <div class="skill-icon text-blue"><i class="fa-solid fa-database"></i></div>
-            <h4>PostgreSQL / MySQL</h4>
-            <p>Optimasi Query & Relational Schema</p>
-          </div>
-          <div class="skill-card" data-category="frontend">
-            <div class="skill-icon text-cyan"><i class="fa-brands fa-react"></i></div>
-            <h4>React.js</h4>
-            <p>UI Dinamis & Single Page Application</p>
-          </div>
-          <div class="skill-card" data-category="frontend">
-            <div class="skill-icon text-blue"><i class="fa-brands fa-css3-alt"></i></div>
-            <h4>Modern CSS & Tailwind</h4>
-            <p>Responsive, Accessible & Modern UX</p>
-          </div>
-          <div class="skill-card" data-category="devops">
-            <div class="skill-icon text-blue"><i class="fa-brands fa-docker"></i></div>
-            <h4>Docker</h4>
-            <p>Containerization & Env Isolation</p>
-          </div>
-          <div class="skill-card" data-category="devops">
-            <div class="skill-icon text-red"><i class="fa-brands fa-linux"></i></div>
-            <h4>Linux Server (Debian)</h4>
-            <p>Server Admin, Bash & Deployment</p>
-          </div>
-          <div class="skill-card" data-category="iot">
-            <div class="skill-icon text-emerald"><i class="fa-solid fa-microchip"></i></div>
-            <h4>ESP32 & Sensors</h4>
-            <p>Serial Comm, BLE & Microcontroller</p>
-          </div>
-          <div class="skill-card" data-category="devops">
-            <div class="skill-icon text-orange"><i class="fa-brands fa-git-alt"></i></div>
-            <h4>Git & GitHub</h4>
-            <p>Version Control & CI/CD Pipelines</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section section-darker" id="projects">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Showcase</span>
-          <h2 class="section-title">Portofolio Proyek Terpilih</h2>
-          <p class="section-subtitle">Proyek publik yang dikurasi dari repositori GitHub.</p>
-        </div>
-
-        <div class="skills-filter-wrapper" aria-label="Filter proyek">
-          <button class="skill-tab project-tab active" data-project-filter="all">Semua</button>
-          <button class="skill-tab project-tab" data-project-filter="web">Web</button>
-          <button class="skill-tab project-tab" data-project-filter="ai">AI / Python</button>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card" data-category="web">
-            <div class="project-banner bg-gradient-1">
-              <i class="fa-solid fa-clipboard-check project-banner-icon"></i>
+        <div class="mt-8 space-y-3">
+          <div class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 backdrop-blur-md">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-cyan-300"><i class="fa-regular fa-envelope"></i></span>
+            <div class="min-w-0">
+              <p class="text-[11px] uppercase tracking-wider text-slate-500">Email</p>
+              <p id="emailText" class="truncate text-sm text-slate-200">alfisyahrinramadan547@gmail.com</p>
             </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tag">Web App</span>
-                <span class="tag">CBT</span>
-                <span class="tag">TypeScript</span>
-              </div>
-              <h3 class="project-title">EXAM-CBT</h3>
-              <p class="project-summary">Aplikasi ujian berbasis komputer untuk kebutuhan sekolah dengan alur ujian dan antarmuka digital.</p>
-              <div class="project-footer">
-                <div class="tech-stack-icons"><i class="fa-brands fa-js"></i></div>
-                <div>
-                  <a href="https://examcbt-sekolah-v1.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                  <a href="https://github.com/alfsrdn547/EXAM-CBT" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="web">
-            <div class="project-banner bg-gradient-2">
-              <i class="fa-solid fa-hand-holding-medical project-banner-icon"></i>
-            </div>
-            <div class="project-content">
-              <div class="project-tags">
-                <span class="tag">Web App</span>
-                <span class="tag">PKM</span>
-                <span class="tag">TypeScript</span>
-              </div>
-              <h3 class="project-title">APLIKASI-PKM</h3>
-              <p class="project-summary">Aplikasi digital untuk mendukung kebutuhan pengelolaan program PKM dan pengelolaan data di web.</p>
-              <div class="project-footer">
-                <div class="tech-stack-icons"><i class="fa-brands fa-js"></i></div>
-                <div>
-                  <a href="https://aplikasi-pkm.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                  <a href="https://github.com/alfsrdn547/APLIKASI-PKM" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="ai">
-            <div class="project-banner bg-gradient-2"><i class="fa-solid fa-eye project-banner-icon"></i></div>
-            <div class="project-content">
-              <div class="project-tags"><span class="tag">Computer Vision</span><span class="tag">UAS</span><span class="tag">Python</span></div>
-              <h3 class="project-title">Deteksi Kantuk</h3>
-              <p class="project-summary">Proyek UAS deteksi kantuk menggunakan pemrosesan citra dan bahasa Python.</p>
-              <div class="project-footer"><div class="tech-stack-icons"><i class="fa-brands fa-python"></i></div><a href="https://github.com/alfsrdn547/PROJECT_UAS_DETEKSI_KANTUK" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience / Timeline Section -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Track Record</span>
-          <h2 class="section-title">Perjalanan Profesional</h2>
-          <p class="section-subtitle">Pengalaman membangun produk dan memecahkan tantangan teknologi.</p>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2024 — Sekarang</span>
-              <h3 class="timeline-role">Software Developer & System Integration</h3>
-              <p class="timeline-company">IT & Enterprise Solutions</p>
-              <p class="timeline-desc">
-                Mengembangkan integrasi API eksternal, controller server mikro, otomasi pencetakan termal, serta pemeliharaan server database production.
-              </p>
-            </div>
+            <button type="button" id="copyEmailBtn" class="ml-auto shrink-0 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs text-slate-300 transition hover:text-white" aria-label="Salin email"><i class="fa-regular fa-copy"></i></button>
           </div>
 
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2023 — 2024</span>
-              <h3 class="timeline-role">IoT & Embedded Project Lead</h3>
-              <p class="timeline-company">Academic & Independent R&D</p>
-              <p class="timeline-desc">
-                Merancang prototipe IoT pintar berbasis ESP32, sensor ultrasonik, modul BLE, dan integrasi visi komputer cerdas untuk kebutuhan otomasi harian.
-              </p>
+          <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 backdrop-blur-md transition hover:border-white/20">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-cyan-300"><i class="fa-brands fa-github"></i></span>
+            <div class="min-w-0">
+              <p class="text-[11px] uppercase tracking-wider text-slate-500">GitHub</p>
+              <p class="truncate text-sm text-slate-200">github.com/alfsrdn547</p>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square ml-auto text-xs text-slate-500"></i>
+          </a>
+
+          <div class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 backdrop-blur-md">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-cyan-300"><i class="fa-solid fa-location-dot"></i></span>
+            <div class="min-w-0">
+              <p class="text-[11px] uppercase tracking-wider text-slate-500">Location</p>
+              <p class="truncate text-sm text-slate-200">Tangerang / Jakarta, Indonesia (GMT+7)</p>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="section section-darker" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-header">
-            <span class="section-tag">Kolaborasi</span>
-            <h2 class="section-title">Mulai Sesuatu yang Hebat Bersama</h2>
-            <p class="section-subtitle">Punya proyek menarik, kebutuhan integrasi sistem, atau tawaran kerja? Kirimkan pesan sekarang.</p>
+      <form id="contactForm" class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-md sm:p-7">
+        <div class="space-y-4">
+          <div>
+            <label for="name" class="mb-1.5 block text-xs font-medium text-slate-400">Nama Lengkap</label>
+            <input id="name" name="name" type="text" required placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-white/10 bg-[#0B0F19] px-4 py-3 text-sm text-slate-200 placeholder:text-slate-500 focus:border-cyan-400/50 focus:outline-none">
           </div>
-
-          <div class="contact-grid">
-            <div class="contact-info">
-              <div class="info-item">
-                <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
-                <div>
-                  <h4>Email</h4>
-                  <p id="emailText">alfisyahrinramadan547@gmail.com</p>
-                  <button class="copy-btn" id="copyEmailBtn">
-                    <i class="fa-regular fa-copy"></i> Salin Email
-                  </button>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="info-icon"><i class="fa-brands fa-github"></i></div>
-                <div>
-                  <h4>GitHub</h4>
-                  <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" class="link-hover">
-                    github.com/alfsrdn547 <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                  </a>
-                </div>
-              </div>
-
-              <div class="info-item">
-                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div>
-                  <h4>Lokasi</h4>
-                  <p>Tangerang / Jakarta, Indonesia (GMT+7)</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Form -->
-            <form class="contact-form" id="contactForm">
-              <div class="form-group">
-                <label for="name">Nama Lengkap</label>
-                <input type="text" id="name" required placeholder="Contoh: Budi Santoso">
-              </div>
-              <div class="form-group">
-                <label for="email">Alamat Email</label>
-                <input type="email" id="email" required placeholder="budi@example.com">
-              </div>
-              <div class="form-group">
-                <label for="message">Pesan atau Deskripsi Proyek</label>
-                <textarea id="message" rows="4" required placeholder="Ceritakan detail ide atau sistem yang ingin dibuat..."></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-block">
-                <span>Kirim Pesan</span>
-                <i class="fa-solid fa-paper-plane"></i>
-              </button>
-            </form>
+          <div>
+            <label for="email" class="mb-1.5 block text-xs font-medium text-slate-400">Alamat Email</label>
+            <input id="email" name="email" type="email" required placeholder="budi@example.com" class="w-full rounded-xl border border-white/10 bg-[#0B0F19] px-4 py-3 text-sm text-slate-200 placeholder:text-slate-500 focus:border-cyan-400/50 focus:outline-none">
           </div>
+          <div>
+            <label for="message" class="mb-1.5 block text-xs font-medium text-slate-400">Pesan atau Deskripsi Proyek</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Ceritakan detail ide atau sistem yang ingin dibuat..." class="w-full resize-none rounded-xl border border-white/10 bg-[#0B0F19] px-4 py-3 text-sm text-slate-200 placeholder:text-slate-500 focus:border-cyan-400/50 focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 to-sky-400 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:brightness-110">
+            Kirim Pesan <i class="fa-solid fa-paper-plane"></i>
+          </button>
         </div>
-      </div>
+      </form>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>&copy; 2026 Alfi Syahrin Ramdan. Built with pure HTML, CSS, & Vanilla JS.</p>
-      <div class="footer-socials">
-        <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="#hero" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></a>
+  <!-- ===== Footer ===== -->
+  <footer class="mt-8 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4 py-8">
+      <div class="flex flex-col items-center justify-between gap-4 sm:flex-row">
+        <a href="#home" class="font-script text-2xl text-white">Alfi<span class="text-cyan-400">.</span></a>
+        <div class="flex gap-2">
+          <a href="https://github.com/alfsrdn547" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition hover:text-white"><i class="fa-brands fa-github text-sm"></i></a>
+          <a href="mailto:alfisyahrinramadan547@gmail.com" aria-label="Email" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition hover:text-white"><i class="fa-regular fa-envelope text-sm"></i></a>
+          <a href="#home" aria-label="Kembali ke atas" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition hover:text-white"><i class="fa-solid fa-arrow-up text-sm"></i></a>
+        </div>
       </div>
+      <p class="mt-6 text-center text-xs text-slate-500">&copy; 2026 Alfi Syahrin Ramdan. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toastNotification">
-    <i class="fa-solid fa-circle-check"></i>
+  <div id="toastNotification" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 right-6 z-50 flex translate-y-4 items-center gap-2 rounded-xl border border-emerald-400/40 bg-[#0B0F19]/95 px-4 py-3 text-sm text-slate-200 opacity-0 shadow-xl transition-all duration-300">
+    <i class="fa-solid fa-circle-check text-emerald-400"></i>
     <span id="toastMsg">Berhasil disalin!</span>
   </div>
 
-    <script type="module" src="/script.js"></script>
+  <script type="module" src="/script.js"></script>
 </body>
 </html>
