@@ -11,8 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
@@ -194,85 +193,67 @@
         <div class="section-header text-center">
           <span class="section-tag">Showcase</span>
           <h2 class="section-title">Portofolio Proyek Terpilih</h2>
-          <p class="section-subtitle">Studi kasus dan aplikasi nyata yang berhasil dikembangkan.</p>
+          <p class="section-subtitle">Proyek publik yang dikurasi dari repositori GitHub.</p>
+        </div>
+
+        <div class="skills-filter-wrapper" aria-label="Filter proyek">
+          <button class="skill-tab project-tab active" data-project-filter="all">Semua</button>
+          <button class="skill-tab project-tab" data-project-filter="web">Web</button>
+          <button class="skill-tab project-tab" data-project-filter="ai">AI / Python</button>
         </div>
 
         <div class="projects-grid">
-          <!-- Card 1 -->
-          <article class="project-card">
+          <article class="project-card" data-category="web">
             <div class="project-banner bg-gradient-1">
-              <i class="fa-solid fa-network-wired project-banner-icon"></i>
+              <i class="fa-solid fa-clipboard-check project-banner-icon"></i>
             </div>
             <div class="project-content">
               <div class="project-tags">
-                <span class="tag">Backend</span>
-                <span class="tag">API Integration</span>
-                <span class="tag">Healthcare</span>
+                <span class="tag">Web App</span>
+                <span class="tag">CBT</span>
+                <span class="tag">TypeScript</span>
               </div>
-              <h3 class="project-title">Bridging API & Hospital Management</h3>
-              <p class="project-summary">
-                Sistem perantara integrasi data rekam medis elektronik dan verifikasi klaim asuransi kesehatan secara otomatis, aman, dan real-time.
-              </p>
+              <h3 class="project-title">EXAM-CBT</h3>
+              <p class="project-summary">Aplikasi ujian berbasis komputer untuk kebutuhan sekolah dengan alur ujian dan antarmuka digital.</p>
               <div class="project-footer">
-                <div class="tech-stack-icons">
-                  <span title="Node.js"><i class="fa-brands fa-node-js"></i></span>
-                  <span title="SQL"><i class="fa-solid fa-database"></i></span>
-                  <span title="Docker"><i class="fa-brands fa-docker"></i></span>
+                <div class="tech-stack-icons"><i class="fa-brands fa-js"></i></div>
+                <div>
+                  <a href="https://examcbt-sekolah-v1.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://github.com/alfsrdn547/EXAM-CBT" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a>
                 </div>
-                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
           </article>
 
-          <!-- Card 2 -->
-          <article class="project-card">
+          <article class="project-card" data-category="web">
             <div class="project-banner bg-gradient-2">
-              <i class="fa-solid fa-car-side project-banner-icon"></i>
+              <i class="fa-solid fa-hand-holding-medical project-banner-icon"></i>
             </div>
             <div class="project-content">
               <div class="project-tags">
-                <span class="tag">IoT</span>
-                <span class="tag">Computer Vision</span>
-                <span class="tag">ESP32</span>
+                <span class="tag">Web App</span>
+                <span class="tag">PKM</span>
+                <span class="tag">TypeScript</span>
               </div>
-              <h3 class="project-title">Smart Parking System with YOLO Vision</h3>
-              <p class="project-summary">
-                Deteksi slot parkir kosong menggunakan algoritma visual YOLO yang dihubungkan ke mikrokontroler ESP32 via serial protocol untuk display real-time.
-              </p>
+              <h3 class="project-title">APLIKASI-PKM</h3>
+              <p class="project-summary">Aplikasi digital untuk mendukung kebutuhan pengelolaan program PKM dan pengelolaan data di web.</p>
               <div class="project-footer">
-                <div class="tech-stack-icons">
-                  <span title="Python"><i class="fa-brands fa-python"></i></span>
-                  <span title="Hardware"><i class="fa-solid fa-microchip"></i></span>
-                  <span title="Linux"><i class="fa-brands fa-linux"></i></span>
+                <div class="tech-stack-icons"><i class="fa-brands fa-js"></i></div>
+                <div>
+                  <a href="https://aplikasi-pkm.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://github.com/alfsrdn547/APLIKASI-PKM" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a>
                 </div>
-                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
           </article>
 
-          <!-- Card 3 -->
-          <article class="project-card">
-            <div class="project-banner bg-gradient-3">
-              <i class="fa-solid fa-chart-line project-banner-icon"></i>
-            </div>
+          <article class="project-card" data-category="ai">
+            <div class="project-banner bg-gradient-2"><i class="fa-solid fa-eye project-banner-icon"></i></div>
             <div class="project-content">
-              <div class="project-tags">
-                <span class="tag">Fullstack</span>
-                <span class="tag">Inventory</span>
-                <span class="tag">Database</span>
-              </div>
-              <h3 class="project-title">Enterprise Inventory & Production Flow</h3>
-              <p class="project-summary">
-                Platform manajemen inventaris dan pelacakan transaksi produksi dengan pencatatan log harian, pelaporan finansial, dan cetak invoice termal otomatis.
-              </p>
-              <div class="project-footer">
-                <div class="tech-stack-icons">
-                  <span title="Fullstack"><i class="fa-solid fa-code"></i></span>
-                  <span title="MySQL"><i class="fa-solid fa-database"></i></span>
-                  <span title="Tailwind"><i class="fa-brands fa-css3"></i></span>
-                </div>
-                <a href="#contact" class="project-link">Diskusi Sistem <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
+              <div class="project-tags"><span class="tag">Computer Vision</span><span class="tag">UAS</span><span class="tag">Python</span></div>
+              <h3 class="project-title">Deteksi Kantuk</h3>
+              <p class="project-summary">Proyek UAS deteksi kantuk menggunakan pemrosesan citra dan bahasa Python.</p>
+              <div class="project-footer"><div class="tech-stack-icons"><i class="fa-brands fa-python"></i></div><a href="https://github.com/alfsrdn547/PROJECT_UAS_DETEKSI_KANTUK" target="_blank" rel="noopener noreferrer" class="project-link">Source <i class="fa-brands fa-github"></i></a></div>
             </div>
           </article>
         </div>
@@ -401,7 +382,6 @@
     <span id="toastMsg">Berhasil disalin!</span>
   </div>
 
-  <!-- Custom JavaScript -->
-  <script src="script.js"></script>
+    <script type="module" src="/script.js"></script>
 </body>
 </html>
